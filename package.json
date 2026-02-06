@@ -1,0 +1,13 @@
+{
+  "name": "3d-gallery-walk",
+  "version": "1.0.0",
+  "description": "Advanced 3D gallery with scroll-driven navigation - Cartier-inspired",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 3000",
+    "preview": "open http://localhost:3000"
+  },
+  "keywords": ["threejs", "webgl", "3d", "scroll", "gsap", "gallery", "architectural", "cartier"],
+  "author": "Jeremy Lee",
+  "license": "MIT"
+}
